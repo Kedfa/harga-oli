@@ -1,0 +1,14 @@
+{
+  "catatan": "Kisaran kasar, hanya info. Harga eceran termasuk penjual online. Bukan harga resmi. Jangan dipakai untuk mengubah harga jual.",
+  "disusun": "2026-12-22",
+  "barang": [
+    {"nama":"Pertamina Meditran SC 15W-40","ukuran_liter":1,"min":83000,"maks":95000,"per":"2026-12","sumber":"https://www.tokopedia.com/find/oli-meditran-sc","cek":"8 toko, versi ecer (tuang) tidak dihitung"},
+    {"nama":"Pertamina Meditran SC 15W-40","ukuran_liter":5,"min":370000,"maks":486000,"per":"2026-12","sumber":"https://www.tokopedia.com/find/meditran-sc-15w40","cek":"5 penawaran"},
+    {"nama":"Pertamina Meditran SC 15W-40","ukuran_liter":10,"min":722000,"maks":783000,"per":"2026-12","sumber":"https://www.tokopedia.com/find/meditran-sc-15w40","cek":"4 penawaran"},
+    {"nama":"Pertamina Prima XP 20W-50","ukuran_liter":1,"min":75000,"maks":80000,"per":"2026-09","sumber":"https://www.medcom.id/otomotif/mobil/PNg1r64k-daftar-harga-oli-mesin-mobil-september-2026"},
+    {"nama":"Pertamina Fastron 10W-40","ukuran_liter":1,"min":85000,"maks":95000,"per":"2026-09","sumber":"https://www.medcom.id/otomotif/mobil/PNg1r64k-daftar-harga-oli-mesin-mobil-september-2026"},
+    {"nama":"Pertamina Fastron Techno 15W-50","ukuran_liter":1,"min":90000,"maks":107500,"per":"2026-09","sumber":"https://www.medcom.id/otomotif/mobil/PNg1r64k-daftar-harga-oli-mesin-mobil-september-2026"},
+    {"nama":"AHM Oil MPX","ukuran_liter":null,"min":75000,"maks":85000,"per":"2026-12","sumber":"https://otomotif.qoo10.co.id/740867/harga-oli-motor-naik-50-70-persen-sejak-lebaran-2026","cek":"Jakarta; varian dan ukuran tidak disebut"},
+    {"nama":"Yamalube","ukuran_liter":null,"min":60000,"maks":80000,"per":"2026-12","sumber":"https://otomotif.qoo10.co.id/740867/harga-oli-motor-naik-50-70-persen-sejak-lebaran-2026","cek":"Jakarta; varian dan ukuran tidak disebut"}
+  ]
+}
